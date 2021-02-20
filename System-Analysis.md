@@ -12,6 +12,7 @@
 | 5.Confirms that everything is all good |                                                                                                                                    |
 |                                        | 6.Asks if the User wants to create another <br>task                                                                                |
 | 7.Answers Yes or No                    |                                                                                                                                    |<br/>
+<br/>
 **Search:**<br/>
 | User                                                         | System                                                                                                   |
 |--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
@@ -20,6 +21,7 @@
 | 3.Selects desired task                                       |                                                                                                          |
 |                                                              | 4.Opens task                                                                                             |
 | 5.Goes about doing what is desired<br>with said task         |                                                                                                          |<br/>
+<br/>
 **Ability to Adjust User Data:**<br/>
 | Admin                                                           | System                                                                                            |
 |-----------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
@@ -32,6 +34,7 @@
 |                                                                 | 7.Temporarily stores data in case of<br>cancel                                                    |
 | 8.Either selects Save or Cancel<br>and is returned to user list |                                                                                                   |
 |                                                                 | 9.If Saved, the password is updated<br>on the user if not the temporary<br>password is thrown out |<br/>
+<br/>
 **New List Use Case:**<br>
 | User                                | System                                                                                                                                                                                                                      |
 |-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -41,6 +44,7 @@
 |                                     | 4. System creates new list with appropriate Title<br>and description. A message is displayed informing<br>the user that the list creation was successful.<br>System asks user if they would like to create another<br>list. |
 | 5. User responds Yes or No.         |                                                                                                                                                                                                                             |<br/>
 |                                     | 6. If yes, return to Step 2. If no, exit.     
+<br/>
 **Log In Use Case:** <br>
 | User                                    | System                                                                                                        |
 |-----------------------------------------|---------------------------------------------------------------------------------------------------------------|
@@ -48,6 +52,7 @@
 |                                         | 2. System asks for username and password.                                                                     |
 | 3. User supplies requested information. |                                                                                                               |
 |                                         | 4. System verifies user input. If accepted, allow user<br>   into application. If rejected, return to Step 2. |<br/>              
+<br/>
 **Log Out Use Case:**<br>
 | User                        | System                                                                                     |
 |-----------------------------|--------------------------------------------------------------------------------------------|
