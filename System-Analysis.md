@@ -1,6 +1,6 @@
 # Use Cases & Diagram for ToDoList Application<br/>
 <h2>Use Case Diagram: </h2>
-![](https://github.com/Schitt-Squad/ToDoList/blob/main/Image/ToDoList%20UseCase%20Diagram.jpeg)
+![alttext](https://github.com/Schitt-Squad/ToDoList/blob/main/Image/ToDoList%20UseCase%20Diagram.jpeg)
 
 <h2>Create Task: </h2>
 
