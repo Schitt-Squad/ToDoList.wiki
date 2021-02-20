@@ -1,8 +1,9 @@
 # Use Cases & Diagram for ToDoList Application<br/>
-**Use Case Diagram:** <br/>
-![alt text] (/ToDoList.wiki/Image/ToDoList_UseCase_Diagram.jpeg)<br/>
+<h2>Use Case Diagram: </h2>
+![alt text] (/Image/ToDoList_UseCase_Diagram.jpg)
 
-**Create Task:** <br/>
+<h2>Create Task: </h2>
+
 | User                                   | System                                                                                                                             |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | 1.Requests to make a new task          |                                                                                                                                    |
@@ -12,8 +13,9 @@
 | 5.Confirms that everything is all good |                                                                                                                                    |
 |                                        | 6.Asks if the User wants to create another <br>task                                                                                |
 | 7.Answers Yes or No                    |                                                                                                                                    |
-<br/>
-**Search:**<br/>
+
+<h2>Search:</h2>
+
 | User                                                         | System                                                                                                   |
 |--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
 | 1.Inputs data relevant to desired task<br>and presses search |                                                                                                          |
@@ -21,8 +23,9 @@
 | 3.Selects desired task                                       |                                                                                                          |
 |                                                              | 4.Opens task                                                                                             |
 | 5.Goes about doing what is desired<br>with said task         |                                                                                                          |
-<br/>
-**Ability to Adjust User Data:**<br/>
+
+<h2>Ability to Adjust User Data:</h2>
+
 | Admin                                                           | System                                                                                            |
 |-----------------------------------------------------------------|---------------------------------------------------------------------------------------------------|
 |                                                                 | 1.Displays User List                                                                              |
@@ -34,7 +37,9 @@
 |                                                                 | 7.Temporarily stores data in case of<br>cancel                                                    |
 | 8.Either selects Save or Cancel<br>and is returned to user list |                                                                                                   |
 |                                                                 | 9.If Saved, the password is updated<br>on the user if not the temporary<br>password is thrown out |
-**New List Use Case:**<br>
+
+<h2>New List Use Case:</h2>
+
 | User                                | System                                                                                                                                                                                                                      |
 |-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1. User requests to make new list.  |                                                                                                                                                                                                                             |
@@ -43,15 +48,19 @@
 |                                     | 4. System creates new list with appropriate Title<br>and description. A message is displayed informing<br>the user that the list creation was successful.<br>System asks user if they would like to create another<br>list. |
 | 5. User responds Yes or No.         |                                                                                                                                                                                                                             |
 |                                     | 6. If yes, return to Step 2. If no, exit.     
-**Log In Use Case:** <br>
+
+<h2>Log In Use Case: </h2>
+
 | User                                    | System                                                                                                        |
 |-----------------------------------------|---------------------------------------------------------------------------------------------------------------|
 | 1. User wants to log in.                |                                                                                                               |
 |                                         | 2. System asks for username and password.                                                                     |
 | 3. User supplies requested information. |                                                                                                               |
-|                                         | 4. System verifies user input. If accepted, allow user<br>   into application. If rejected, return to Step 2. |              
-**Log Out Use Case:**<br>
+|                                         | 4. System verifies user input. If accepted, allow user<br>   into application. If rejected, return to Step 2. |           
+
+<h2>Log Out Use Case:</h2>
+
 | User                        | System                                                                                     |
 |-----------------------------|--------------------------------------------------------------------------------------------|
 | 1. User requests to Log Out |                                                                                            |
-|                             | 2. System saves User data. List manager<br>is emptied and screen is returned to<br>Log In. |                                                                                                                                                                |
+|                             | 2. System saves User data. List manager<br>is emptied and screen is returned to<br>Log In. |                                                                                                                                                              |
