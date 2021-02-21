@@ -1,6 +1,6 @@
 # Use Cases & Diagram for ToDoList Application<br/>
 <h2>Use Case Diagram: </h2>
-![alt text](Image/ToDoList%20UseCase%20Diagram.png)
+[[Image/ToDoList%20UseCase%20Diagram.jpeg|ALT TEXT]]
 
 <h2>Create Task: </h2>
 
