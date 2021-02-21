@@ -37,7 +37,7 @@
 | 8.Either selects Save or Cancel<br>and is returned to user list |                                                                                                   |
 |                                                                 | 9.If Saved, the password is updated<br>on the user if not the temporary<br>password is thrown out |
 
-<h2>New List Use Case:</h2>
+<h2>New List:</h2>
 
 | User                                | System                                                                                                                                                                                                                      |
 |-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -48,7 +48,7 @@
 | 5. User responds Yes or No.         |                                                                                                                                                                                                                             |
 |                                     | 6. If yes, return to Step 2. If no, exit.     
 
-<h2>Log In Use Case: </h2>
+<h2>Log In: </h2>
 
 | User                                    | System                                                                                                        |
 |-----------------------------------------|---------------------------------------------------------------------------------------------------------------|
@@ -57,7 +57,7 @@
 | 3. User supplies requested information. |                                                                                                               |
 |                                         | 4. System verifies user input. If accepted, allow user<br>   into application. If rejected, return to Step 2. |           
 
-<h2>Log Out Use Case:</h2>
+<h2>Log Out:</h2>
 
 | User                        | System                                                                                     |
 |-----------------------------|--------------------------------------------------------------------------------------------|
