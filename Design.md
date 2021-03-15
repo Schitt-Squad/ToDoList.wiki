@@ -8,11 +8,14 @@
 ### Create List
 ![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/Create_List.png)
 
-![alt text](Image/LogIn_Sequence_Diagram.png "Log In")
+### Log In
+![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/LogIn_Sequence_Diagram.png)
 
-![alt text](Image/LogOut_Sequence_Diagram.png "Log Out")
+### Log Out
+![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/LogOut_Sequence_Diagram.png)
 
-![alt text](Image/Search_Sequence_Diagram.png "Search")
+### Search
+![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/Search_Sequence_Diagram.png)
 
 ## Class Diagram
 ![alt text](Image/ToDoList_ClassDiagram.png "Class Diagram")
