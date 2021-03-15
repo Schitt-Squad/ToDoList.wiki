@@ -21,4 +21,4 @@
 ![alt text](Image/ToDoList_ClassDiagram.png "Class Diagram")
 
 ## UI Design
-![alt text](Image/"UI Design".bmpr "UI Design")
+![](https://github.com/Schitt-Squad/ToDoList/blob/188cc0dc3e958de96506439fc96b66041bad385b/Image/UI%20Design.pdf)
