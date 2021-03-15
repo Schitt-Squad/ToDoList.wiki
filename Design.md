@@ -22,4 +22,4 @@
 
 ## UI Design
 ![](https://github.com/Schitt-Squad/ToDoList/blob/188cc0dc3e958de96506439fc96b66041bad385b/Image/UI%20Design.pdf)
-![alt text](Image/"UI Design".pdf "UI Design")
+![alt text](Image/UI%20Design.pdf "UI Design")
