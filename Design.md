@@ -21,5 +21,26 @@
 ![alt text](Image/ToDoList_ClassDiagram.png "Class Diagram")
 
 ## UI Design
-![](https://github.com/Schitt-Squad/ToDoList/blob/188cc0dc3e958de96506439fc96b66041bad385b/Image/UI%20Design.pdf)
-![alt text](Image/UI%20Design.pdf "UI Design")
+### Admin
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/Admin.png)
+
+### Log In
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/Log%20In.png)
+
+### New List
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/New%20List.png)
+
+### New Task
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/New%20Task.png)
+
+### New User
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/New%20User.png)
+
+### Search
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/Search.png)
+
+### User View
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/User%20View.png)
+
+### View Task
+![](https://github.com/Schitt-Squad/ToDoList/blob/97677eb40e2fa495378c2a02a887166af88b6e2a/Image/View%20Task.png)
