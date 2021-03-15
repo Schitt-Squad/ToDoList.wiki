@@ -1,7 +1,11 @@
 ## Sequence Diagrams
+### Ability to Adjust User Data
 ![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/Ability_To_Adjust_User_Data.png)
-![alt text](Image/Create_Task_Sequence_Diagram.png "Create Task")
 
+### Create Task
+![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/Create_Task_Sequence_Diagram.png)
+
+### Create List
 ![](https://github.com/Schitt-Squad/ToDoList/blob/30a643de4930ba0d07b85e42c37d7725491691f2/Image/Create_List.png)
 
 ![alt text](Image/LogIn_Sequence_Diagram.png "Log In")
